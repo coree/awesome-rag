@@ -247,6 +247,10 @@ Processing: A Survey**
   *CocoIndex is an open-source ETL framework to index data for AI, such as RAG; with realtime incremental updates and support custom logic like lego.*  
   [`Website`](https://cocoindex.io/)
 
+- **ReadAnyDoc**  
+  *Open-source document parser for the ingestion step: reads PDFs, scans and Office files with a vision model you choose and returns Markdown, tables or schema fields, each value with the page and box it came from, so RAG answers can cite their source.*  
+  [`Website`](https://readanydoc.com) [`GitHub`](https://github.com/arpitpatel25/ReadAnyDoc)
+
 ## Other Collections
 
 - [Awesome LLM RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG)
