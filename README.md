@@ -247,6 +247,10 @@ Processing: A Survey**
   *CocoIndex is an open-source ETL framework to index data for AI, such as RAG; with realtime incremental updates and support custom logic like lego.*  
   [`Website`](https://cocoindex.io/)
 
+- **RAGFuse**  
+  *Python toolkit for RAG over your own documents. The vector store (Chroma, Pinecone, Weaviate) and the LLM (OpenAI, Ollama, LM Studio, local Hugging Face) are swapped through configuration, with a CLI, Python API and REST API.*  
+  [`GitHub`](https://github.com/github-AmanSinghRajput/RAGFuse) [`PyPI`](https://pypi.org/project/ragfuse-ai/)
+
 ## Other Collections
 
 - [Awesome LLM RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG)
