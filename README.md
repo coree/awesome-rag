@@ -244,6 +244,7 @@ Processing: A Survey**
   [`Website`](https://unstructured.io/)
 
 - **CocoIndex**  
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source self-hosted context plane and multi-connector RAG knowledge base on ClickHouse combining hybrid search, entity graphs, and code-linked memory.
   *CocoIndex is an open-source ETL framework to index data for AI, such as RAG; with realtime incremental updates and support custom logic like lego.*  
   [`Website`](https://cocoindex.io/)
 
