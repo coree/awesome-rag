@@ -247,6 +247,10 @@ Processing: A Survey**
   *CocoIndex is an open-source ETL framework to index data for AI, such as RAG; with realtime incremental updates and support custom logic like lego.*  
   [`Website`](https://cocoindex.io/)
 
+- **Veselo AI**  
+  *Unified OpenAI-compatible AI API gateway for LLM generation, embeddings, and multimodal RAG workflows, with a remote MCP server, npm CLI (`npx veselo-ai`), and Go, Rust, PHP, and TypeScript SDKs.*  
+  [`Website`](https://veselo.ai) [`GitHub`](https://github.com/KOLAYDER69/veselo-ai)
+
 ## Other Collections
 
 - [Awesome LLM RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG)
