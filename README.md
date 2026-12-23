@@ -247,6 +247,10 @@ Processing: A Survey**
   *CocoIndex is an open-source ETL framework to index data for AI, such as RAG; with realtime incremental updates and support custom logic like lego.*  
   [`Website`](https://cocoindex.io/)
 
+- **aisearch.sh**  
+  *Curated directory of AI search engines, web-search APIs for agents, and RAG search and retrieval engines, with pricing per 1,000 queries and comparisons.*  
+  [`Website`](https://aisearch.sh/)
+
 ## Other Collections
 
 - [Awesome LLM RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG)
