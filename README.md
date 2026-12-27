@@ -247,6 +247,10 @@ Processing: A Survey**
   *CocoIndex is an open-source ETL framework to index data for AI, such as RAG; with realtime incremental updates and support custom logic like lego.*  
   [`Website`](https://cocoindex.io/)
 
+- **Advanced Hybrid RAG**
+*Document question answering with hybrid BM25 and vector retrieval, cross encoder reranking and page level citations through Streamlit and FastAPI, with evaluation tools.*
+[`Website`](https://github.com/ShashankS1011/advanced-hybrid-rag)
+
 ## Other Collections
 
 - [Awesome LLM RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG)
